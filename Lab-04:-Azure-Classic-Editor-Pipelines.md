@@ -106,9 +106,9 @@ In Azure Devops we can configure any kind of Agent, from CentOS to Ubuntu to Win
 
 ![image](https://user-images.githubusercontent.com/99440004/183766650-3124c221-4316-40c1-9889-2efef08ee9a0.png)
 
-Let's use the ubuntu-20.04 image for now.
+Let's use a Self Hosted Agent.
 
-![image](https://user-images.githubusercontent.com/99440004/183766558-3ae7116d-1f79-428c-9d52-5f7bc789d17d.png)
+![image](https://user-images.githubusercontent.com/99440004/183773915-384b83e9-455f-4a85-a6b5-f61310644746.png)
 
 ## Getting Sources
 
@@ -204,7 +204,27 @@ Let's save and queue the pipeline and run our job.
 
 ADO again provides the option to Save Comment, Choose Agent configuration and the repo branch.
 
-![image](https://user-images.githubusercontent.com/99440004/183772571-a13b7adb-6bc0-4ca5-99c8-7750d88ae610.png)
+![image](https://user-images.githubusercontent.com/99440004/183773960-1e0ff9b7-a31a-4d3c-9fbd-6bac3aa6dae3.png)
+
+After Save & Run.
+
+![image](https://user-images.githubusercontent.com/99440004/183773789-02be941f-5d86-442c-885a-f1fd2b46a66c.png)
+
+And that's how a successful pipeline job will look like
+
+![image](https://user-images.githubusercontent.com/99440004/183774028-2fe06cc0-b875-492a-b6d6-f49d06db3574.png)
+
+![image](https://user-images.githubusercontent.com/99440004/183774060-66d3151a-5ae5-4a1f-ae41-7101d4757c74.png)
+
+![image](https://user-images.githubusercontent.com/99440004/183774108-f4dfd563-86d5-473d-b4f5-e9ea6612c46f.png)
+
+![image](https://user-images.githubusercontent.com/99440004/183774152-fc498bfc-e0ff-414b-a959-c367234c295b.png)
+
+![image](https://user-images.githubusercontent.com/99440004/183774183-5184fcf6-5bc6-41e3-98bd-19f0c2985470.png)
+
+![image](https://user-images.githubusercontent.com/99440004/183774226-e2266dee-678a-4fa2-9b16-72529a0c4b7c.png)
+
+![image](https://user-images.githubusercontent.com/99440004/183774249-b632d94d-d660-461e-b775-e16eaaff5e91.png)
 
 
 
