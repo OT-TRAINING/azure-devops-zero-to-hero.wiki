@@ -18,4 +18,4 @@ Here we'll go with a starter pipeline, though we can also use pre-configured tem
 
 ![Uploading image.png…]()
 
-Just for an example, 
+Just for an example, a Maven pipeline will look like
