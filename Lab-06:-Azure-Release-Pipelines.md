@@ -94,8 +94,12 @@ Now go to release to see the logs
 
 You might have guessed it by now that we don't have yet configured for Continuous Integration.
 
-For that we'll go back to our Build pipeline and check the Enable continuous integration box under Triggers.
+For that we'll go back to our Build pipeline and check the Enable continuous integration box under Triggers. Which will trigger the Build Pipeline after every new pushed changes in the parent repo.
 
 ![image](https://user-images.githubusercontent.com/99440004/183801500-e3be9ab6-a86c-4714-a5e4-97b9ff4a004c.png)
+
+Along with that go to Artifact Triggers option  and enable the Continuous Deployment Trigger.
+
+![image](https://user-images.githubusercontent.com/99440004/183801984-1b1c2b93-0bf8-4b14-9d60-ed7aa32dbbc7.png)
 
 After this our Release pipeline will get triggered after every new and successful build.
