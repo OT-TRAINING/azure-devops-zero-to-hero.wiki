@@ -37,3 +37,15 @@ First upload a new Secure file.
 ![image](https://user-images.githubusercontent.com/99440004/183841237-f8474b96-1542-4e15-b50b-4beba81f82a6.png)
 
 Similarly we can also pass secure files in our YAML pipelines.
+
+`- task: DownloadSecureFile@1`
+  `name: caCertificate`
+  `displayName: 'Download CA certificate'`
+  `inputs:`
+    `secureFile: 'myCACertificate.pem'`
+
+`- script: |`
+    `echo Installing $(caCertificate.secureFilePath) to the trusted CA directory...`
+    `sudo chown root:root $(caCertificate.secureFilePath)`
+    `sudo chmod a+r $(caCertificate.secureFilePath)`
+    `sudo ln -s -t /etc/ssl/certs/ $(caCertificate.secureFilePath)`
