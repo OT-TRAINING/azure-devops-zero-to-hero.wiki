@@ -16,3 +16,4 @@ After successful completion of the script our machines will be up and running.
 
 ![image](https://user-images.githubusercontent.com/99440004/183873049-6283fcc8-40e5-4361-a241-0ebd05af5dff.png)
 
+Now we can add a Deployment Group Job
