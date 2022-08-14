@@ -1,5 +1,7 @@
 # Deployment Groups, Tasks Group & Environments in Azure
 
+## Deployment Groups
+
 A deployment group is a logical set of deployment target machines that have agents installed on each one. Deployment groups represent the physical environments; for example, "Dev", "Test", or "Production" environment. In effect, a deployment group is just another grouping of agents, much like an agent pool.
 
 First we will add a Deployment Group
@@ -91,4 +93,6 @@ Now let's inspect the status of our deployment group.
 As we can see that both our targets Release-18 of the build Stage-1.
 
 And that's how we can manage multiple deployments using single pipeline.
+
+## Task Group
 
