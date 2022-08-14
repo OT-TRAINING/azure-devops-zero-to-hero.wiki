@@ -96,3 +96,24 @@ And that's how we can manage multiple deployments using single pipeline.
 
 ## Environments Group
 
+Let's create an environment in Azure Devops.
+
+![image](https://user-images.githubusercontent.com/99440004/184557515-1b0fba82-b126-49ac-abe7-0c8d5011e2fe.png)
+
+Add an VM resource.
+
+![image](https://user-images.githubusercontent.com/99440004/184557528-8d5cf57f-2896-401e-9382-e8933d7504fe.png)
+
+Now simply copy the given command and paste it into our Linux server.
+
+![image](https://user-images.githubusercontent.com/99440004/184557565-35a1690a-7eb7-4160-bdf9-766b7ea0b7dd.png)
+
+![image](https://user-images.githubusercontent.com/99440004/184557631-de4cc6d3-023a-499e-a567-c02f20874184.png)
+
+![image](https://user-images.githubusercontent.com/99440004/184557666-4acf71ec-0c36-4b23-a867-1dc102fecc20.png)
+
+Similarly we can add multiple servers into our environment.
+
+![image](https://user-images.githubusercontent.com/99440004/184557842-9fc10096-86d2-45e3-9185-c49bd76757d3.png)
+
+
