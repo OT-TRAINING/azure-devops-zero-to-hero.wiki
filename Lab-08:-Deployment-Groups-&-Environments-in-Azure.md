@@ -1,4 +1,4 @@
-# Deployment Groups, Tasks Group & Environments in Azure
+# Deployment Groups & Environments in Azure
 
 ## Deployment Groups
 
@@ -94,5 +94,5 @@ As we can see that both our targets Release-18 of the build Stage-1.
 
 And that's how we can manage multiple deployments using single pipeline.
 
-## Task Group
+## Environments Group
 
