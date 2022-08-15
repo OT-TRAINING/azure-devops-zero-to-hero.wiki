@@ -116,4 +116,14 @@ Similarly we can add multiple servers into our environment.
 
 ![image](https://user-images.githubusercontent.com/99440004/184557842-9fc10096-86d2-45e3-9185-c49bd76757d3.png)
 
+Now we can use the environment in our pipelines.
 
+![image](https://user-images.githubusercontent.com/99440004/184718036-9d6e1f41-232d-45b1-ba23-4912c3c1755b.png)
+
+![image](https://user-images.githubusercontent.com/99440004/184718131-0a5246ae-c30f-4c2d-9f0c-40aa84ec824e.png)
+
+And that's how we can deploy into our Environment
+
+![image](https://user-images.githubusercontent.com/99440004/184718344-29621d83-5aae-422a-b05b-09ad602c94c4.png)
+
+![image](https://user-images.githubusercontent.com/99440004/184718251-2ecca120-12a9-4e5d-ba33-46ef144fef1b.png)
